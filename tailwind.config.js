@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -21,34 +22,32 @@ export default {
         },
         backdropIn: { from: { opacity: '0' }, to: { opacity: '1' } },
         backdropOut: { from: { opacity: '1' }, to: { opacity: '0' } },
-      },
-
-      modalIn: {
-        from: { opacity: '0', transform: 'perspective(1000px) rotateX(-20deg) translateY(40px) scale(0.9)' },
-        to: { opacity: '1', transform: 'perspective(1000px) rotateX(0) translateY(0) scale(1)' },
-      },
-      modalOut: {
-        from: { opacity: '1', transform: 'perspective(1000px) rotateX(0) translateY(0) scale(1)' },
-        to: { opacity: '0', transform: 'perspective(1000px) rotateX(15deg) translateY(30px) scale(0.92)' },
-      },
-
-      // Pindah card: next
-      cardOutNext: {
-        from: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
-        to: { opacity: '0', transform: 'perspective(1000px) rotateY(-50deg) translateX(-40px)' },
-      },
-      cardInNext: {
-        from: { opacity: '0', transform: 'perspective(1000px) rotateY(50deg) translateX(40px)' },
-        to: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
-      },
-      // Pindah card: prev
-      cardOutPrev: {
-        from: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
-        to: { opacity: '0', transform: 'perspective(1000px) rotateY(50deg) translateX(40px)' },
-      },
-      cardInPrev: {
-        from: { opacity: '0', transform: 'perspective(1000px) rotateY(-50deg) translateX(-40px)' },
-        to: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
+        modalIn: {
+          from: { opacity: '0', transform: 'perspective(1000px) rotateX(-20deg) translateY(40px) scale(0.9)' },
+          to: { opacity: '1', transform: 'perspective(1000px) rotateX(0) translateY(0) scale(1)' },
+        },
+        modalOut: {
+          from: { opacity: '1', transform: 'perspective(1000px) rotateX(0) translateY(0) scale(1)' },
+          to: { opacity: '0', transform: 'perspective(1000px) rotateX(15deg) translateY(30px) scale(0.92)' },
+        },
+        // Pindah card: next
+        cardOutNext: {
+          from: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
+          to: { opacity: '0', transform: 'perspective(1000px) rotateY(-50deg) translateX(-40px)' },
+        },
+        cardInNext: {
+          from: { opacity: '0', transform: 'perspective(1000px) rotateY(50deg) translateX(40px)' },
+          to: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
+        },
+        // Pindah card: prev
+        cardOutPrev: {
+          from: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
+          to: { opacity: '0', transform: 'perspective(1000px) rotateY(50deg) translateX(40px)' },
+        },
+        cardInPrev: {
+          from: { opacity: '0', transform: 'perspective(1000px) rotateY(-50deg) translateX(-40px)' },
+          to: { opacity: '1', transform: 'perspective(1000px) rotateY(0) translateX(0)' },
+        },
       },
       animation: {
         fadeInLeft: 'fadeInLeft 1s ease-out forwards',

@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Nav } from './Nav';
 import { Sec } from './Sec';
 import { Kotak } from './Kotak';
@@ -9,11 +8,12 @@ import { SecFour } from './SecFour';
 import { SecFive } from './SecFive';
 import { Footer } from './Footer';
 import { Arrow } from './Arrow';
+import { ThemeProvider } from './ThemeContext';
 
 function App() {
   return (
-    <>
-      <div className="bg-[#0B2447] relative px-1 sm:px-[20px] pb-0">
+    <ThemeProvider>
+      <div className="bg-slate-50 text-slate-900 dark:bg-[#0B2447] dark:text-white transition-colors duration-300 relative px-1 sm:px-[20px] pb-0">
         <Nav />
         <Sec />
         <Kotak />
@@ -24,8 +24,8 @@ function App() {
         <SecFive />
         <Arrow />
         <Footer />
-      </div>{' '}
-    </>
+      </div>
+    </ThemeProvider>
   );
 }
 
